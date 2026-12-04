@@ -1,26 +1,319 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Essential maintenance</title>
-<link rel="icon" href="data:,">
-<style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#f8f7f3;color:#243044;font:16px/1.65 system-ui,sans-serif}
-main{max-width:620px;text-align:center;background:white;border:1px solid #e4e5e7;border-radius:20px;padding:clamp(24px,6vw,56px);box-shadow:0 12px 40px #2430440d}
-h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:0 0 24px}
-p{color:#526071}
-a{color:#243044;overflow-wrap:anywhere}
-hr{border:0;border-top:1px solid #e4e5e7;margin:28px 0}
-</style>
+  <title>Programmes | In A Brick Play</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/script.js"></script>
+<link rel="icon" type="image/webp" href="assets/images/new-logo.webp">
 </head>
-<body><main>
-<h1>Closed for essential maintenance</h1>
-<p>Our website is temporarily unavailable while we make some essential updates.</p>
-<p>We look forward to welcoming you back soon.</p>
-<hr>
-<p>For enquiries, please contact:<br><a href="mailto:inabrickplay@gmail.com">inabrickplay@gmail.com</a></p>
-<p>Thank you for your patience and understanding.</p>
-</main></body></html>
+
+<body>
+  <div class="topbar">Structured play, wellbeing and communication support</div>
+
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <img src="assets/images/new-logo.webp" alt="In A Brick logo">In A Brick
+    </a>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="programmes.html">Programmes</a>
+      <a href="roles.html">How It Works</a>
+      <a href="appointments.html">Appointments</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section">
+      <div class="wrap center">
+        <span class="badge">Our programmes</span>
+        <h2>Choose the right support</h2>
+        <p class="lead" style="margin:auto">
+          Structured brick-based sessions for social skills, communication, wellbeing,
+          bereavement support, schools, groups and events.
+        </p>
+
+        <div class="programme-card-grid">
+          <a class="programme-card blue" href="#social">
+            <span>🧱</span>
+            <h3>Social Skills</h3>
+            <p>Confidence, teamwork and communication.</p>
+          </a>
+
+          <a class="programme-card green" href="#butterfly">
+            <span>🦋</span>
+            <h3>Butterfly Wings</h3>
+            <p>Bereavement support through play.</p>
+          </a>
+
+          <a class="programme-card orange" href="#sound">
+            <span>🔊</span>
+            <h3>Build & Breathe</h3>
+          <p>Sound therapy, mindfulness and calming play.</p>
+          </a>
+
+          <a class="programme-card yellow" href="#schools">
+            <span>🏫</span>
+            <h3>Schools</h3>
+            <p>Workshops for classrooms and groups.</p>
+          </a>
+
+          <a class="programme-card red" href="#one-to-one">
+            <span>👤</span>
+            <h3>1:1 Sessions</h3>
+            <p>Individual support tailored to the child.</p>
+          </a>
+
+          <a class="programme-card navy" href="#parties">
+            <span>🎉</span>
+            <h3>Parties</h3>
+            <p>Fun, creative events and celebrations.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="social" class="section programme-detail">
+      <div class="wrap detail-grid">
+        <div>
+          <span class="badge">Social Skills</span>
+          <h2>Building confidence through shared play</h2>
+          <p class="lead">
+            Sessions are designed to help children practise communication, teamwork,
+            turn taking, listening, problem solving and confidence in a fun, structured way.
+          </p>
+          <a class="btn" href="appointments.html">Enquire about social skills</a>
+        </div>
+        <div class="detail-panel">
+          <h3>Children practise:</h3>
+          <ul class="clean">
+            <li>Taking turns and sharing ideas</li>
+            <li>Listening and following instructions</li>
+            <li>Working together towards a shared build</li>
+            <li>Celebrating progress and success</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="butterfly" class="section programme-detail soft-blue">
+      <div class="wrap detail-grid">
+        <div>
+          <span class="badge">Butterfly Wings</span>
+          <h2>Bereavement support through play</h2>
+          <p class="lead">
+            A gentle, supportive programme helping children, young people and families
+            remember, express, build and heal — one brick at a time.
+          </p>
+
+          <div class="resource-grid">
+            <div>Memory activities</div>
+            <div>Feelings prompts</div>
+            <div>Creative builds</div>
+            <div>Storytelling</div>
+            <div>Family support</div>
+            <div>School sessions</div>
+          </div>
+
+          <a class="btn" href="contact.html">Enquire about Butterfly Wings</a>
+        </div>
+
+        <div class="poster-frame">
+          <img src="assets/images/butterfly-wings.webp" alt="Butterfly Wings bereavement support poster">
+        </div>
+      </div>
+    </section>
+
+<section id="sound" class="section programme-detail">
+  <div class="wrap detail-grid">
+    <div>
+      <span class="badge">Build & Breathe</span>
+      <h2>Sound therapy, mindfulness and gentle play</h2>
+      <p class="lead">
+        Using singing bowls, chimes, rainsticks, drums and other calming sounds,
+        Build & Breathe offers children a peaceful space to relax, regulate emotions,
+        reduce anxiety and build resilience through mindful listening and play.
+      </p>
+
+      <div class="resource-grid">
+        <div>Emotional regulation</div>
+        <div>Mindful listening</div>
+        <div>Breathing activities</div>
+        <div>Calming instruments</div>
+        <div>Confidence building</div>
+        <div>Resilience support</div>
+      </div>
+
+      <a class="btn" href="contact.html">Enquire about Build & Breathe</a>
+    </div>
+
+    <div class="detail-panel orange-panel">
+      <h3>Sessions can include:</h3>
+      <ul class="clean">
+        <li>Singing bowls and chimes</li>
+        <li>Rainsticks and drums</li>
+        <li>Calming sound exploration</li>
+        <li>Mindfulness through play</li>
+        <li>Listening, rhythm and turn taking</li>
+        <li>Relaxation and sensory regulation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+    <section id="schools" class="section programme-detail soft-yellow">
+      <div class="wrap detail-grid">
+        <div>
+          <span class="badge">Schools</span>
+          <h2>Workshops for schools and groups</h2>
+          <p class="lead">
+            Interactive sessions for schools, SEN settings, community groups and wellbeing programmes.
+          </p>
+          <a class="btn" href="contact.html">Ask about school workshops</a>
+        </div>
+        <div class="detail-panel">
+          <h3>Suitable for:</h3>
+          <ul class="clean">
+            <li>Classroom workshops</li>
+            <li>Small group support</li>
+            <li>Wellbeing programmes</li>
+            <li>Transition or confidence-building sessions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="one-to-one" class="section programme-detail">
+      <div class="wrap detail-grid">
+        <div>
+          <span class="badge">1:1 Sessions</span>
+          <h2>Individual support tailored to the child</h2>
+          <p class="lead">
+            Personalised sessions can support confidence, communication, emotional wellbeing,
+            social development and creative problem solving.
+          </p>
+          <a class="btn" href="appointments.html">Enquire about 1:1 sessions</a>
+        </div>
+        <div class="detail-panel">
+          <h3>Helpful for:</h3>
+          <ul class="clean">
+            <li>Children who prefer quieter support</li>
+            <li>Confidence building</li>
+            <li>Communication practice</li>
+            <li>Emotional regulation and expression</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="parties" class="section programme-detail soft-blue">
+      <div class="wrap detail-grid">
+        <div>
+          <span class="badge">Parties & Events</span>
+          <h2>Creative brick-based celebrations</h2>
+          <p class="lead">
+            Fun, structured building activities for birthday parties, family events,
+            community days and children’s entertainment.
+          </p>
+          <a class="btn" href="contact.html">Ask about parties</a>
+        </div>
+        <div class="detail-panel">
+          <h3>Events can include:</h3>
+          <ul class="clean">
+            <li>Birthday parties</li>
+            <li>Community events</li>
+            <li>Family fun sessions</li>
+            <li>Seasonal workshops</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap cta">
+        <div>
+          <h2>Not sure which programme is right?</h2>
+          <p>Send us a message and we’ll help guide you towards the best option.</p>
+        </div>
+        <a class="btn yellow" href="appointments.html">Make an enquiry</a>
+      </div>
+    </section>
+  </main>
+
+<footer class="footer">
+
+<div class="footer-top"></div>
+
+<div class="wrap footer-grid">
+
+<div class="footer-brand">
+
+<img src="assets/images/new-logo.webp" alt="In A Brick">
+
+<h3>In A Brick Play</h3>
+
+<p>
+Building confidence, communication and emotional wellbeing
+through creative brick-based learning.
+</p>
+
+</div>
+
+
+<div>
+
+<h4>Quick Links</h4>
+
+<ul class="footer-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="programmes.html">Programmes</a></li>
+<li><a href="appointments.html">Appointments</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</div>
+
+
+<div>
+
+<h4>Contact</h4>
+
+<div class="footer-contact">
+
+<a href="mailto:inabrickplay@gmail.com">
+📧 inabrickplay@gmail.com
+</a>
+
+<a href="https://wa.me/447563944078">
+📱 07563 944078
+</a>
+
+<a href="https://instagram.com/in_a_brick26">
+📷 @in_a_brick26
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+© 2026 In A Brick Play • Fun, professional and inclusive brick-based learning.
+</p>
+
+<p>
+Not affiliated with or endorsed by LEGO®.
+</p>
+
+</div>
+
+</footer>
+</body>
+</html>
